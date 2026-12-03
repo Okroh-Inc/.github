@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-66 -66 132 132" width="1024" height="1024">
+  <title>Okroh icon (fingerprint O), transparent background</title>
+  <g fill="none" stroke="#0F8C8C" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="44" stroke-width="11"/>
+    <g stroke-width="6.3">
+      <path d="M-25.20 16.55 V5.40 A25.20 25.20 0 0 1 25.20 5.40 V16.55"/>
+      <path d="M-15.30 25.98 V5.40 A15.30 15.30 0 0 1 15.30 5.40 V25.98"/>
+      <path d="M-5.85 29.58 V5.40 A5.85 5.85 0 0 1 5.85 5.40 V29.58"/>
+    </g>
+  </g>
+</svg>
